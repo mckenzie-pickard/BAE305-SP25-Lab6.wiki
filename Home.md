@@ -35,3 +35,7 @@ Question 4
 a) What is the resolution? One hundreth of a centimeter (limited by ruler graduations)
 b) Is it approximately plus or minus 0.2 cm of the actual measurement from the ruler.
 
+Part 2- Move it
+3. Question: What is the minimum speed number for the motors to move forward? 
+* 75
+
