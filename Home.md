@@ -1,5 +1,5 @@
 Welcome to the BAE305-SP25-Lab6 wiki!
-
+~~~~
 const int trigPin = 11;
 
 const int echoPin = 12;
@@ -30,7 +30,7 @@ Serial.println(distance);
 delay(100);
 
 }
-
+~~~~
 Question 4
 a) What is the resolution? One hundreth of a centimeter (limited by ruler graduations)
 b) Is it approximately plus or minus 0.2 cm of the actual measurement from the ruler.
