@@ -40,7 +40,7 @@ Part 2- Move it
 * 75
 
 Code with Sensor
-
+~~~~
 /*
   SparkFun Inventor’s Kit
   Circuit 5B - Remote Control Robot
@@ -244,3 +244,4 @@ void leftMotor(int motorSpeed)                        //function for driving the
   }
   analogWrite(PWMB, abs(motorSpeed));                 //now that the motor direction is set, drive it at the entered speed
 }
+~~~~
