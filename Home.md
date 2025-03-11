@@ -18,6 +18,26 @@ During the lab, the ultrasonic sensor was connected to an Arduino-based system t
 
 # Assembly Procedure
 
+### Part 1 - Learn to Listen
+
+* Build the circuit as shown in figure 1. After you connect the ultrasonic sensor, connect the VCC pin to the + voltage on the board, the Trig pin to pin ~11 on the RedBoard, the Echo pin to the 12 pin on the RedBoard, and the GND to the ground on the circuit board. 
+* Connect the RedBoard to the computer and start up the Arduino IDE. Make sure to set the code to the correct arduino board.
+* On the Arduino IDE, program an algorithm that reads the distance from the sensor and send the value over serial communications. 
+* Use this as reference when creating the code. You will need to change the PIN numbers in the code for ECHO and TRIG. [Distance From Sensor-Arduino IDE](https://projecthub.arduino.cc/Isaac100/getting-started-with-the-hc-sr04-ultrasonic-sensor-7cabe1)
+* Save the code.
+* Answer the given questions before moving onto the next part. 
+
+### Part 2 - Move It
+
+* Build Figure 2. Move the ultrasonic sensor towards the bottom of the circuit board to make room for the Motor Driver. Change the pins from ~11 and 12 to 7 and ~6 respectively. 
+* Set up the right side of the Motor Driver: connect the PWMA to pin ~11 on the Red Board, AI1 to 12, AI2 to 13, STBY to + voltage, BI1 to 8, BI2 to ~9, and PWMB to ~10. GND is left alone with no wired connection.  
+* Set up the left side of the Motor Driver: Connect VM to pin VIN on the RedBoard, VCC to + voltage, GND to GND, A01 to one of the red wires on the motor, A02 to the black wire on the motor, B02 to the black wire on the other motor, and B01 to the red wire on the other motor. The bottom GND pin is left empty. 
+* Triple check your wiring to make sure it is connected properly. It helps to have a fresh pair of eyes to check it.
+* If you need to reset up the arduino on the Arduino IDE program, do so.
+* Write a code to control the movement of both motors using the link as guidance.[Controlling Motor Movement - Arduino IDE](https://learn.sparkfun.com/tutorials/sparkfun-inventors-kit-experiment-guide---v40/circuit-5b-remote-controlled-robot) 
+* Insert commands via serial port to move both motors at 3 different speeds: slow, medium, fast. Save the code in a separate file.
+* In the code you just created, make it to where the code makes the motors move as if the robot were turning right, left, and going backwards at any speed. Save it as a separate code.
+* Put together the code from Part 1 and the one just created.  These codes together should make the motors stop when the distance measured is less than 10cm. Save the code. 
 
 ## Test Equipment
 * Computer Running Arduino IDE
