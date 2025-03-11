@@ -1,4 +1,22 @@
 Welcome to the BAE305-SP25-Lab6 wiki!
+# Lab Report for Lab 6 of BAE305 Spring 2025
+# Lab 6: Moving with Purpose - Sensing and Mobility for Basic Robot Applications
+* By: Philip Caldbeck and McKenzie Pickard
+* 12 March 2025
+
+# Summary
+
+## Materials
+
+# Assembly Procedure
+
+## Test Equipment
+
+## Test Procedures
+
+
+# Results
+Code 1
 ~~~~
 const int trigPin = 11;
 
@@ -39,7 +57,7 @@ Part 2- Move it
 3. Question: What is the minimum speed number for the motors to move forward? 
 * 75
 
-Code with Sensor
+Code 2: Code with Sensor
 ~~~~
 /*
   SparkFun Inventor’s Kit
@@ -245,3 +263,19 @@ void leftMotor(int motorSpeed)                        //function for driving the
   analogWrite(PWMB, abs(motorSpeed));                 //now that the motor direction is set, drive it at the entered speed
 }
 ~~~~
+
+# Discussion
+
+### Part 1-Learn to listen
+
+4. (a) What is the resolution of this sensing system? (b) Try to move your obstacle by a millimeter and determine qualitatively how precise it is.
+* 
+(a) One hundredth of a centimeter (limited by ruler graduations)
+(b) It is approximately plus or minus 0.2 cm of the actual measurement from the ruler.
+
+### Part 2-Move It
+
+3. What is the minimum speed number for the motors to move forward?
+* 75
+
+# Conclusion
