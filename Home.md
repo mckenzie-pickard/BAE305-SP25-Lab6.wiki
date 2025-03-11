@@ -5,6 +5,9 @@ Welcome to the BAE305-SP25-Lab6 wiki!
 * 12 March 2025
 
 # Summary
+The goal of this lab was to develop a basic collision-avoidance system for a robot by integrating an ultrasonic sensor with motor control. The ultrasonic sensor was used to measure distances to nearby objects, and an H-Bridge motor driver controlled the robot's movement based on the sensor readings. 
+
+During the lab, the ultrasonic sensor was connected to an Arduino-based system to detect obstacles, and a motor control algorithm was implemented to adjust the robot's movement. The program enabled the robot to move at different speeds and stop when an object was detected within a set range. The experiment successfully demonstrated the robot's ability to sense and react to obstacles, enhancing understanding of sensor integration, motor actuation, and autonomous navigation principles. 
 
 ## Materials
 * SparkFun Inventor's Kit:
@@ -56,13 +59,6 @@ Serial.println(distance);
 delay(100);
 }
 ~~~~
-Question 4
-a) What is the resolution? One hundreth of a centimeter (limited by ruler graduations)
-b) Is it approximately plus or minus 0.2 cm of the actual measurement from the ruler.
-
-Part 2- Move it
-3. Question: What is the minimum speed number for the motors to move forward? 
-* 75
 
 Code 2: Code with Sensor
 ~~~~
