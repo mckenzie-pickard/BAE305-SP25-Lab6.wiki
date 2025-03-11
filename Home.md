@@ -7,10 +7,17 @@ Welcome to the BAE305-SP25-Lab6 wiki!
 # Summary
 
 ## Materials
+* SparkFun Inventor's Kit:
+   * RedBoard
+   * Ultrasonic Sensor
+   * Two Motors
+   * Motor Driver
 
 # Assembly Procedure
 
+
 ## Test Equipment
+* Computer Running Arduino IDE
 
 ## Test Procedures
 
