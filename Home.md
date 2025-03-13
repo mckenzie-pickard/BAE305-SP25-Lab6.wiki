@@ -46,6 +46,8 @@ During the lab, the ultrasonic sensor was connected to an Arduino-based system t
 
 
 # Results
+
+<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab5/blob/main/IMG_3586.jpg?raw=true" width="350" height="500">
 Code 1
 ~~~~
 const int trigPin = 11;
