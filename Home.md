@@ -43,8 +43,9 @@ During the lab, the ultrasonic sensor was connected to an Arduino-based system t
 * Computer Running Arduino IDE
 
 ## Test Procedures
-1. Ultrasonic Sensor Test (Distance Measurement)
+**1. Ultrasonic Sensor Test (Distance Measurement)**
 Objective: Verify accurate distance readings from the sensor.
+
 Steps:
 
 Upload the sensor code to the Arduino.
@@ -52,8 +53,9 @@ Open the Serial Monitor in the Arduino IDE.
 Place an object at varying distances.
 Compare the sensor readings with a ruler.
 
-2. Motor Control Test (Basic Movement & Speed Control)
+**2. Motor Control Test (Basic Movement & Speed Control)**
 Objective: Ensure motors respond correctly to serial commands.
+
 Steps:
 
 Upload the motor control code to the Arduino.
@@ -67,8 +69,9 @@ Observe motor responses and ensure correct behavior.
 Adjust speed values in code if needed for smooth movement.
 *Note: For some reason a "space" following the word "stop" was required to actually stop the motor. We were unable to fix this issue but understand that the input sytax portion of our code is to blame.
 
-3. Collision Avoidance Test
+**3. Collision Avoidance Test**
 Objective: Verify the robot stops when an obstacle is detected.
+
 Steps:
 
 Upload the final integrated code (sensor + motor control).
@@ -78,8 +81,9 @@ Confirm the robot stops when the object is within 10 cm.
 Remove the obstacle and confirm the robot resumes movement when commanded.
 Repeat with different speeds and directions.
 
-4. Full System Test
+**4. Full System Test**
 Objective: Ensure all components work together reliably.
+
 Steps:
 
 Reset the Arduino and power on the system.
