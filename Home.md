@@ -51,7 +51,7 @@ Figure 1: Wiring for ultrasonic distance sensor.
 
 <img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab6/blob/main/IMG_2831.jpg" width="350" height="500">
 
-Figure 2: Proof of measurement accuracy to compare with "sensed" value shown in Figure 3.
+Figure 2: Proof of measurement accuracy to compare with "sensed" value shown in Figure 3. Note that the curved edge of the textbook increased the difficulty of measurement, as discussed in the **Discussion** section.
 
 <img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab6/blob/main/IMG_2832.jpg" width="350" height="500">
 
