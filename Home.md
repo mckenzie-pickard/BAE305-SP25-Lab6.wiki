@@ -51,11 +51,11 @@ Figure 1: Wiring for ultrasonic distance sensor.
 
 <img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab6/blob/main/IMG_2831.jpg" width="350" height="500">
 
-Figure 2: Distance output printed into the serial readout within the Arduino IDE.
+Figure 2: Proof of measurement accuracy to compare with "sensed" value shown in Figure 3.
 
 <img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab6/blob/main/IMG_2832.jpg" width="350" height="500">
 
-Figure 3: Proof of measurement accuracy to compare with "sensed" value shown in Figure 2.
+Figure 3: Distance output printed into the serial readout within the Arduino IDE.
 
 <img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab6/blob/main/IMG_2835.jpg" width="350" height="500">
 
