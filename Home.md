@@ -291,14 +291,17 @@ void leftMotor(int motorSpeed)                        //function for driving the
 
 ### Part 1-Learn to listen
 
-4. (a) What is the resolution of this sensing system? (b) Try to move your obstacle by a millimeter and determine qualitatively how precise it is.
+4. What is the resolution of this sensing system? Try to move your obstacle by a millimeter and determine qualitatively how precise it is.
 * 
-(a) One hundredth of a centimeter (limited by ruler graduations)
-(b) It is approximately plus or minus 0.2 cm of the actual measurement from the ruler.
+(a) Our system's resolution is approximately one-hundredth of a centimeter. Our resolution is limited by the ruler graduations, which are in millimeters. The human eye has a resolving power that can only effectively gauge distance to about one-tenth of a millimeter.
+(b) It is approximately plus or minus 2 millimeters of the actual measurement from the ruler. The inaccuracy of our measurement could partially be attributed to the difficulty of measuring the distance with the ruler since the sensor surface and our object are not completely parallel. Furthermore, calibration of the sensor was not performed. Had we performed multiple tests, we could have included an adjustment factor into the distance calculation portion of the code. This would greatly reduce the discrepancy in our "measured" vs. "sensed" distance.
 
 ### Part 2-Move It
 
 3. What is the minimum speed number for the motors to move forward?
-* 75
+* We found the minimum speed number for the motors to move to be 75.
 
 # Conclusion
+In this lab, we successfully integrated an ultrasonic sensor with motor control to develop a basic collision-avoidance system for a robot. By programming the sensor to detect obstacles and adjusting motor movement accordingly, we demonstrated the robot's ability to navigate autonomously and respond to its environment. Key findings included the sensor's resolution of approximately ±2 mm and the minimum speed of 75 required for motor movement. This experiment enhanced our understanding of sensor integration, motor actuation, and real-time decision-making in robotics. The key takeaway is that effective obstacle avoidance requires precise sensor calibration and optimized motor control for reliable autonomous navigation.
+
+In this lab, one of the major parts was to successfully integrate an ultrasonic sensor with motor control to build a reliable and simple collision-avoidance system. The program we wrote allowed the sensor to control the motors given a clearance distance of 10cm. During the lab, we demonstrated the robot's ability to navigate autonomously and respond to changing conditions in the environment. The resolution of our system was approximately ±2 mm. However, our system needs further development as both very large and very small distances led to highly inaccurate results. This experiment enhanced our understanding of sensors and how to use them in controlling auxillary components. A key takeaway of this lab is that effective obstancle avoidance requires precision in the sensor calibration, which in many cases, requires large amounts of test data and repeated trials.
