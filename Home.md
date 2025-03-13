@@ -292,14 +292,13 @@ void leftMotor(int motorSpeed)                        //function for driving the
 ### Part 1-Learn to listen
 
 4. What is the resolution of this sensing system? Try to move your obstacle by a millimeter and determine qualitatively how precise it is.
-* 
 (a) Our system's resolution is approximately one-hundredth of a centimeter. Our resolution is limited by the ruler graduations, which are in millimeters. The human eye has a resolving power that can only effectively gauge distance to about one-tenth of a millimeter.
 (b) It is approximately plus or minus 2 millimeters of the actual measurement from the ruler. The inaccuracy of our measurement could partially be attributed to the difficulty of measuring the distance with the ruler since the sensor surface and our object are not completely parallel. Furthermore, calibration of the sensor was not performed. Had we performed multiple tests, we could have included an adjustment factor into the distance calculation portion of the code. This would greatly reduce the discrepancy in our "measured" vs. "sensed" distance.
 
 ### Part 2-Move It
 
 3. What is the minimum speed number for the motors to move forward?
-* We found the minimum speed number for the motors to move to be 75.
+We found the minimum speed number for the motors to move to be 75.
 
 # Conclusion
 
