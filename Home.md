@@ -79,7 +79,7 @@ Observe motor responses and ensure correct behavior.
 
 Adjust speed values in code if needed for smooth movement.
 
-*Note: For some reason a "space" following the word "stop" was required to actually stop the motor. We were unable to fix this issue but understand that the input sytax portion of our code is to blame.
+*Note: For some reason a single space following the word "stop" was required when entering the stop command to actually stop the motor. We were unable to fix this issue but understand that the "if statement" portion of the code associated with the stopping function is to blame.
 
 **3. Collision Avoidance Test**
 Objective: Verify the robot stops when an obstacle is detected.
