@@ -300,6 +300,7 @@ void leftMotor(int motorSpeed)                        //function for driving the
 ### Part 2-Move It
 
 3. What is the minimum speed number for the motors to move forward?
+
 We found the minimum speed number for the motors to move to be 75.
 
 # Conclusion
