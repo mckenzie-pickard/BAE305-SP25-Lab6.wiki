@@ -29,7 +29,11 @@ During the lab, the ultrasonic sensor was connected to an Arduino-based system t
 
 ### Part 2 - Move It
 
-* Build Figure 2. Move the ultrasonic sensor towards the bottom of the circuit board to make room for the Motor Driver. Change the pins from ~11 and 12 to 7 and ~6 respectively. 
+**Figure 4:**
+
+<img src="https://github.com/mckenzie-pickard/BAE305-SP25-Lab6/blob/main/Image%20(1).jpeg?raw=true" width="700" height="500">
+
+* Build Figure 4. Move the ultrasonic sensor towards the bottom of the circuit board to make room for the Motor Driver. Change the pins from ~11 and 12 to 7 and ~6 respectively. 
 * Set up the right side of the Motor Driver: connect the PWMA to pin ~11 on the Red Board, AI1 to 12, AI2 to 13, STBY to + voltage, BI1 to 8, BI2 to ~9, and PWMB to ~10. GND is left alone with no wired connection.  
 * Set up the left side of the Motor Driver: Connect VM to pin VIN on the RedBoard, VCC to + voltage, GND to GND, A01 to one of the red wires on the motor, A02 to the black wire on the motor, B02 to the black wire on the other motor, and B01 to the red wire on the other motor. The bottom GND pin is left empty. 
 * Triple check your wiring to make sure it is connected properly. It helps to have a fresh pair of eyes to check it.
